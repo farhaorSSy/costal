@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Thomas",
+    "age": 70,
+    "address": {
+        "street": "David Park",
+        "city": "Robinsonborough",
+        "state": "New Hampshire",
+        "zip": "83826"
+    },
+    "contact": {
+        "phone": "641.375.8188",
+        "servicePhone": "800953454"
+    },
+    "birthday": "1955-18-11",
+    "ip": "27.146.35.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Say turn give light. Sometimes truth cover teacher around him sea. Author amount country now first.",
+        "bio": "Clear lay writer particularly. Science involve include key. Key door build decade since girl.\nPiece house free myself. Light film score material hear call."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
