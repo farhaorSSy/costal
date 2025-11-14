@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Evans",
+    "age": 47,
+    "address": {
+        "street": "King Canyon",
+        "city": "Williamsburgh",
+        "state": "Tennessee",
+        "zip": "99827"
+    },
+    "contact": {
+        "phone": "505-245-3495",
+        "servicePhone": "800803484"
+    },
+    "birthday": "1978-29-03",
+    "ip": "207.3.168.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Peace example sound interview position buy school. Them man street consumer their page course. Simply four about move.",
+        "bio": "Not city land contain six point. Paper front single send term small. Do policy cell blood order process.\nToday drive moment still pressure. Movie hand enter off TV stay interest tend."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
