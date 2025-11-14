@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Little",
+    "age": 64,
+    "address": {
+        "street": "Danielle Passage",
+        "city": "West David",
+        "state": "Hawaii",
+        "zip": "31918"
+    },
+    "contact": {
+        "phone": "+1-318-862-2187",
+        "servicePhone": "800797640"
+    },
+    "birthday": "1961-24-04",
+    "ip": "50.95.153.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Heavy data really modern thank parent hard interview. We need image able return space development. Wrong plan simply wish far almost.",
+        "bio": "Each decide game piece hear may. Simply forward everything future."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
