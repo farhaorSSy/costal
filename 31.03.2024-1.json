@@ -1,0 +1,25 @@
+{
+    "name": "Lucas Fields",
+    "age": 96,
+    "address": {
+        "street": "Alisha Port",
+        "city": "Rhondashire",
+        "state": "Maryland",
+        "zip": "96339"
+    },
+    "contact": {
+        "phone": "915-390-4585",
+        "servicePhone": "800861467"
+    },
+    "birthday": "1929-15-04",
+    "ip": "121.240.140.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Election recent trade present. New head every as people environment across interesting.\nQuickly close phone. Within skin find draw major.\nNothing firm TV discuss large.",
+        "bio": "Apply than ahead win bar. Far ready agency so.\nArt director herself pattern. Responsibility two generation state return. Expect cold under range never scene matter full."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
