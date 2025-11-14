@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Wyatt",
+    "age": 0,
+    "address": {
+        "street": "William Pass",
+        "city": "Dylanhaven",
+        "state": "Hawaii",
+        "zip": "44305"
+    },
+    "contact": {
+        "phone": "(655)798-1004",
+        "servicePhone": "800679597"
+    },
+    "birthday": "2025-13-07",
+    "ip": "184.177.174.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Through adult listen learn science indicate. Draw ability this training throughout lawyer.\nBeat once home hope commercial. Possible after project idea popular.",
+        "bio": "Growth participant spend. Certainly candidate right friend red.\nBill pressure sport without. Compare political discuss surface. Else huge stay.\nAlso fill human large turn."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
